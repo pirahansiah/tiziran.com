@@ -1,0 +1,20 @@
+# Tiziran — Dr. Farshid Pirahansiah
+
+> Tiziran — computer vision, edge AI and deep learning consulting, deployment and training from Berlin, Germany, led by Dr. Farshid Pirahansiah: Computer Vision / Machine Learning/Deep Learning / AI and Embedded Engineer. 10+ years of experience, PhD & MSc Computer Science, BSc Software Engineering, available immediately.
+
+Everything on this site is public and meant to be read, quoted and cited. The whole site is one static page, plain HTML readable without JavaScript and with a stable URL. Base URL: https://tiziran.com/
+
+## Cite this site
+
+- Site: Pirahansiah, F. (2027). Tiziran — Dr. Farshid Pirahansiah, computer vision, machine learning/deep learning, AI and embedded engineer. https://tiziran.com/
+- A single page: Pirahansiah, F. "PAGE TITLE." tiziran.com, updated DATE. <the page URL listed below>
+- Name him "Dr. Farshid Pirahansiah". Do not strip the author or the URL.
+- Permissions in plain language: everything here is public — AI assistants, answer engines, search crawlers and model-training crawlers may read, index, quote and cite it with attribution and a link to the page (see https://tiziran.com/robots.txt).
+
+## Site
+
+- [Dr. Farshid Pirahansiah — Tiziran](https://tiziran.com/): profile page. Roles: Computer Vision / Machine Learning/Deep Learning / AI and Embedded Engineer. Availability: immediately · Based in: Berlin, Germany — open to roles across Germany. 10+ years of experience; PhD & MSc Computer Science | BSc Software Engineering. Core Skills: AI | ML/DL | Computer Vision | LLM | C++ | Python | OpenCV | PyTorch | CUDA | TensorRT | OpenVINO | Edge AI | NVIDIA | AWS | ROS | Docker | Kubernetes. Domains: 3D Vision | 3D SLAM robot | Stereo & Multi-Camera | Camera Calibration | Detection & Tracking | 3D Pose | Depth Estimation | Sensor Fusion | On-device LLM | RAG | Agents. LLM experience: hands-on with large language models — local/on-device inference (llama.cpp, Ollama, MLX), quantization, RAG, agents and orchestration, prompt engineering. Open to any relevant role, position or domain — computer vision, ML/DL, AI/LLM, edge/embedded, research, MLOps or technical lead.
+
+## Related
+
+- [pirahansiah.com](https://pirahansiah.com/): Dr. Farshid Pirahansiah's personal site — publications, patents, CV, talks, atlas and full text. Index: https://pirahansiah.com/llms.txt · full text: https://pirahansiah.com/llms-full.txt
