@@ -75,6 +75,58 @@ p { margin: 0 0 14px; }
   margin-bottom: 16px;
 }
 
+.site-footer {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.site-footer p { margin: 0; }
+
+.site-footer a { color: var(--muted); }
+
+.legal {
+  padding: 56px 24px 56px;
+}
+
+.legal-inner {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.legal h1 {
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  margin-bottom: 6px;
+}
+
+.legal-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.legal h2 {
+  font-size: 1.05rem;
+  margin: 26px 0 8px;
+  color: var(--accent);
+}
+
+.legal p, .legal li {
+  font-size: 0.95rem;
+  color: var(--ink-2);
+}
+
+.legal ul { padding-left: 1.2em; margin: 0 0 14px; }
+
+.legal a { color: var(--accent); }
+
+.legal-back { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); }
+
 @media (max-width: 640px) {
   .profile { padding: 44px 20px 40px; }
+  .site-footer { padding: 0 20px 32px; }
+  .legal { padding: 40px 20px; }
 }

@@ -17,4 +17,5 @@ Everything on this site is public and meant to be read, quoted and cited. The wh
 
 ## Related
 
+- [Legal notice, privacy and disclaimer](https://tiziran.com/legal.html): site operator, GDPR/EU privacy information, advertising/third-party disclosure, and the as-is disclaimer — content is provided for research and development (R&D) and information only, without warranty, use at your own risk; open-source and third-party material remains under its own licenses.
 - [pirahansiah.com](https://pirahansiah.com/): Dr. Farshid Pirahansiah's personal site — publications, patents, CV, talks, atlas and full text. Index: https://pirahansiah.com/llms.txt · full text: https://pirahansiah.com/llms-full.txt
